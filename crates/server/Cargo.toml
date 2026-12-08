@@ -1,0 +1,17 @@
+[package]
+name = "d-remote-server"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+d-remote-protocol = { path = "../protocol" }
+hex.workspace = true
+rand.workspace = true
+rustls.workspace = true
+tokio.workspace = true
+tokio-rustls.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true

@@ -1,0 +1,9 @@
+/target
+/docs
+/deploy
+/.github/workflows/deploy.yml
+**/*.rs.bk
+*.pdb
+.env
+.DS_Store
+Thumbs.db

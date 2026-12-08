@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#015C92"/>
+      <stop offset="100%" stop-color="#2D82B5"/>
+    </linearGradient>
+    <linearGradient id="backScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#53A7D8"/>
+      <stop offset="100%" stop-color="#2D82B5"/>
+    </linearGradient>
+    <linearGradient id="frontScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BCE6FF"/>
+      <stop offset="100%" stop-color="#88CDF6"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle container -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg2)"/>
+  <rect x="12" y="12" width="232" height="232" rx="52" fill="none" stroke="#BCE6FF" stroke-opacity="0.22" stroke-width="2"/>
+
+  <!-- Back (Remote) Monitor -->
+  <rect x="82" y="48" width="128" height="94" rx="16" fill="url(#backScreen)" stroke="#88CDF6" stroke-width="3"/>
+  <circle cx="100" cy="64" r="4" fill="#BCE6FF"/>
+  <circle cx="114" cy="64" r="4" fill="#88CDF6"/>
+
+  <!-- Front (Local) Monitor -->
+  <rect x="46" y="102" width="128" height="94" rx="16" fill="url(#frontScreen)"/>
+  <!-- Inner screen viewport -->
+  <rect x="58" y="114" width="104" height="70" rx="8" fill="#015C92"/>
+
+  <!-- Bidirectional sync arrows inside front viewport -->
+  <path d="M84 142 H130 L122 134" fill="none" stroke="#BCE6FF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M136 158 H90 L98 166" fill="none" stroke="#53A7D8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stand accent -->
+  <rect x="92" y="204" width="36" height="8" rx="4" fill="#88CDF6"/>
+</svg>

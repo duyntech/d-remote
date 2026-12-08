@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#015C92"/>
+      <stop offset="60%" stop-color="#2D82B5"/>
+      <stop offset="100%" stop-color="#53A7D8"/>
+    </linearGradient>
+    <linearGradient id="ring3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BCE6FF"/>
+      <stop offset="100%" stop-color="#88CDF6"/>
+    </linearGradient>
+  </defs>
+  <!-- Squircle container -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg3)"/>
+
+  <!-- Bold vertical pillar of D -->
+  <rect x="64" y="56" width="28" height="144" rx="14" fill="#BCE6FF"/>
+
+  <!-- Outer signal arc forming the curve of D -->
+  <path d="M108 66 C158 66 194 92 194 128 C194 164 158 190 108 190" fill="none" stroke="url(#ring3)" stroke-width="22" stroke-linecap="round"/>
+
+  <!-- Inner signal arc -->
+  <path d="M108 98 C136 98 156 111 156 128 C156 145 136 158 108 158" fill="none" stroke="#53A7D8" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Active connection node -->
+  <circle cx="116" cy="128" r="11" fill="#BCE6FF"/>
+</svg>
