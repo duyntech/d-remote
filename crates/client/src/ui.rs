@@ -725,13 +725,13 @@ impl DRemoteApp {
                     .fill(BG_WHITE)
                     .stroke(egui::Stroke::new(1.0_f32, BORDER_CARD))
                     .rounding(egui::Rounding::same(12.0))
-                    .inner_margin(egui::Margin::same(20.0));
+                    .inner_margin(egui::Margin::same(16.0));
 
                 ui.columns(2, |cols| {
                     // Left Card: Allow Remote Control (Host)
                     cols[0].push_id("host_card", |ui| {
                         card_frame.show(ui, |ui| {
-                            ui.set_min_height(260.0);
+                            ui.set_min_height(315.0);
                             ui.label(
                                 egui::RichText::new(s.allow_remote_title)
                                     .color(BLUE_900)
@@ -871,7 +871,7 @@ impl DRemoteApp {
                     // Right Card: Control Remote Computer (Viewer)
                     cols[1].push_id("viewer_card", |ui| {
                         card_frame.show(ui, |ui| {
-                            ui.set_min_height(260.0);
+                            ui.set_min_height(315.0);
                             ui.label(
                                 egui::RichText::new(s.control_remote_title)
                                     .color(BLUE_900)

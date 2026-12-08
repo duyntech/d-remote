@@ -74,8 +74,8 @@ fn main() -> Result<()> {
     let _guard = rt.enter();
 
     let mut viewport = egui::ViewportBuilder::default()
-        .with_inner_size([820.0, 520.0])
-        .with_min_inner_size([720.0, 440.0]);
+        .with_inner_size([840.0, 610.0])
+        .with_min_inner_size([740.0, 580.0]);
 
     if let Some(icon) = load_app_icon() {
         viewport = viewport.with_icon(std::sync::Arc::new(icon));
