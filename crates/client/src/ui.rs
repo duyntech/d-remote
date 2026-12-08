@@ -682,7 +682,7 @@ impl DRemoteApp {
                 });
             });
 
-        // Clean Status Footer (right badge pinned first, left log cleanly truncated with hover tooltip)
+        // Clean Status Footer (copyright + right badge pinned first, left log cleanly truncated with hover tooltip)
         egui::TopBottomPanel::bottom("footer")
             .frame(
                 egui::Frame::none()
@@ -692,6 +692,16 @@ impl DRemoteApp {
             )
             .show(ctx, |ui| {
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    ui.hyperlink_to(
+                        egui::RichText::new(format!(
+                            "© 2026 duyntech · v{}",
+                            env!("CARGO_PKG_VERSION")
+                        ))
+                        .color(TEXT_SLATE_400)
+                        .size(11.5),
+                        "https://github.com/duyntech/d-remote",
+                    );
+                    ui.separator();
                     ui.label(
                         egui::RichText::new(s.footer_file_sync)
                             .color(BLUE_700)
