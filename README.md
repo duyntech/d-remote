@@ -126,3 +126,9 @@ Output binaries:
 ```powershell
 d-remote-client.exe --server-host <IP_OR_DOMAIN> --signaling-port 7443
 ```
+
+---
+
+## License
+
+Copyright (c) 2026 **duyntech**. Licensed under the [MIT License](LICENSE).
